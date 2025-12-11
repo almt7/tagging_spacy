@@ -1,0 +1,25 @@
+{
+  "label_smoothing":0.05,
+  "labels":[
+    "abbrev",
+    "adj",
+    "adv",
+    "conj",
+    "conj_sub",
+    "digit",
+    "interj",
+    "noun",
+    "noun_prop",
+    "part_neg",
+    "part_verb",
+    "prep",
+    "pron",
+    "pron_dem",
+    "pron_rel",
+    "punc",
+    "verb",
+    "verb_pseudo"
+  ],
+  "neg_prefix":"!",
+  "overwrite":false
+}
